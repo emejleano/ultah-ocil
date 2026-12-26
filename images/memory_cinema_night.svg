@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="roomGlow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFE8EC"/>
+      <stop offset="55%" stop-color="#F7BFD0"/>
+      <stop offset="100%" stop-color="#6B2B46"/>
+    </radialGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFF5F8"/>
+      <stop offset="65%" stop-color="#FFB1C4"/>
+      <stop offset="100%" stop-color="#D91B6E"/>
+    </radialGradient>
+    <linearGradient id="blanketGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9EBB"/>
+      <stop offset="100%" stop-color="#B10056"/>
+    </linearGradient>
+    <linearGradient id="bucketGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFD9E1"/>
+    </linearGradient>
+    <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7B2" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#FFD166" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFD166" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3D1727" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Cozy Room Backdrop -->
+  <rect width="800" height="600" fill="url(#roomGlow)"/>
+
+  <!-- Blanket Fort Curtains -->
+  <path d="M0,0 L210,0 Q130,260 0,340 Z" fill="#A2385C" opacity="0.85"/>
+  <path d="M800,0 L590,0 Q670,260 800,340 Z" fill="#A2385C" opacity="0.85"/>
+
+  <!-- Glowing Cinema Screen -->
+  <g filter="url(#softShadow)">
+    <rect x="190" y="95" width="420" height="245" rx="22" fill="#3D2C30" stroke="#FFFFFF" stroke-width="6"/>
+    <rect x="206" y="111" width="388" height="213" rx="14" fill="url(#screenGlow)"/>
+    <!-- Cute Movie Scene on Screen -->
+    <circle cx="400" cy="215" r="56" fill="#FFFFFF" opacity="0.5"/>
+    <path d="M400 245 C365 215 352 195 365 178 C377 164 395 175 400 186 C405 175 423 164 435 178 C448 195 435 215 400 245 Z" fill="#D91B6E"/>
+    <text x="400" y="295" font-family="sans-serif" font-size="20" font-weight="bold" fill="#76153C" text-anchor="middle">SPIDER x PRINCESS NIGHT</text>
+  </g>
+
+  <!-- String of Tumblr Fairy Lights -->
+  <path d="M30,55 Q210,120 400,70 Q590,120 770,55" fill="none" stroke="#FFF5F6" stroke-width="3" opacity="0.85"/>
+  <g>
+    <circle cx="95" cy="76" r="22" fill="url(#bulbGlow)"/><circle cx="95" cy="76" r="6" fill="#FFFBE0"/>
+    <circle cx="195" cy="92" r="22" fill="url(#bulbGlow)"/><circle cx="195" cy="92" r="6" fill="#FFFBE0"/>
+    <circle cx="300" cy="86" r="22" fill="url(#bulbGlow)"/><circle cx="300" cy="86" r="6" fill="#FFFBE0"/>
+    <circle cx="400" cy="70" r="24" fill="url(#bulbGlow)"/><circle cx="400" cy="70" r="7" fill="#FFFBE0"/>
+    <circle cx="500" cy="86" r="22" fill="url(#bulbGlow)"/><circle cx="500" cy="86" r="6" fill="#FFFBE0"/>
+    <circle cx="605" cy="92" r="22" fill="url(#bulbGlow)"/><circle cx="605" cy="92" r="6" fill="#FFFBE0"/>
+    <circle cx="705" cy="76" r="22" fill="url(#bulbGlow)"/><circle cx="705" cy="76" r="6" fill="#FFFBE0"/>
+  </g>
+
+  <!-- Fluffy Pillows & Blanket -->
+  <ellipse cx="400" cy="520" rx="340" ry="110" fill="url(#blanketGrad)" filter="url(#softShadow)"/>
+  <ellipse cx="190" cy="450" rx="95" ry="58" transform="rotate(-12 190 450)" fill="#FFF0F2" stroke="#FFB1C4" stroke-width="4"/>
+  <ellipse cx="610" cy="450" rx="95" ry="58" transform="rotate(12 610 450)" fill="#FFF0F2" stroke="#FFB1C4" stroke-width="4"/>
+
+  <!-- Cute Chibi Figures from Behind Watching Screen -->
+  <!-- Left: Chibi Spider Hoodie -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="315" cy="445" rx="58" ry="50" fill="#D91B6E"/>
+    <circle cx="315" cy="378" r="46" fill="#B10056"/>
+    <!-- Cute Spider Hood Ears / Web Accent -->
+    <path d="M285,375 Q315,355 345,375" fill="none" stroke="#FFB1C4" stroke-width="3"/>
+    <path d="M295,350 L315,378 L335,350" fill="none" stroke="#FFB1C4" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right: Chibi Princess with Tiara -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="485" cy="448" rx="56" ry="48" fill="#FE81A6"/>
+    <circle cx="485" cy="384" r="44" fill="#5A3327"/>
+    <!-- Golden 3D Tiara -->
+    <path d="M456,352 L468,328 L485,344 L502,328 L514,352 Z" fill="#FFD166" stroke="#B67C00" stroke-width="2.5"/>
+    <circle cx="485" cy="336" r="5" fill="#FF4D8D"/>
+  </g>
+
+  <!-- Big Pink Strawberry Popcorn Bucket in Center -->
+  <g transform="translate(360, 415)" filter="url(#softShadow)">
+    <!-- Popcorn puffs -->
+    <circle cx="20" cy="8" r="16" fill="#FFF8F8"/>
+    <circle cx="40" cy="2" r="18" fill="#FFD9E1"/>
+    <circle cx="60" cy="8" r="16" fill="#FFF8F8"/>
+    <circle cx="32" cy="14" r="14" fill="#FFB1C4"/>
+    <circle cx="50" cy="14" r="14" fill="#FFF8F8"/>
+    <!-- Striped Bucket -->
+    <polygon points="8,16 72,16 62,88 18,88" fill="url(#bucketGrad)" stroke="#B10056" stroke-width="3"/>
+    <polygon points="24,16 34,16 32,88 24,88" fill="#FE81A6"/>
+    <polygon points="48,16 58,16 52,88 44,88" fill="#FE81A6"/>
+    <circle cx="40" cy="52" r="11" fill="#D91B6E"/>
+    <text x="40" y="57" font-size="13" text-anchor="middle" fill="#FFFFFF">♥</text>
+  </g>
+
+  <!-- Floating Sparkles -->
+  <text x="145" y="185" font-size="26">✨</text>
+  <text x="640" y="175" font-size="26">✨</text>
+  <text x="400" y="340" font-size="24" text-anchor="middle">💖</text>
+</svg>

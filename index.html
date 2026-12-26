@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Florentina Natalia Anggraeni — Multiverse 3D Edition</title>
+  <meta name="description" content="Kejutan ulang tahun interaktif bernuansa 3D Spider-Verse x Disney Princess untuk Florentina Natalia Anggraeni.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#B10056',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#D91B6E',
+            'light-on-primary-container': '#FFF5F6',
+            'light-secondary': '#A2385C',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FE81A6',
+            'light-on-secondary-container': '#76153C',
+            'light-tertiary': '#006822',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#00842E',
+            'light-on-tertiary-container': '#E5FFE0',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'light-error-container': '#FFDAD6',
+            'light-on-error-container': '#93000A',
+            'light-background': '#FFF8F8',
+            'light-on-background': '#27171B',
+            'light-surface': '#FFF8F8',
+            'light-surface-dim': '#EFD3D8',
+            'light-surface-bright': '#FFF8F8',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FFF0F2',
+            'light-surface-container': '#FFE8EC',
+            'light-surface-container-high': '#FEE1E6',
+            'light-surface-container-highest': '#F8DCE1',
+            'light-on-surface': '#27171B',
+            'light-surface-variant': '#FFD9E1',
+            'light-on-surface-variant': '#5A4046',
+            'light-outline': '#8E6F76',
+            'light-outline-variant': '#E2BDC5',
+            'light-inverse-surface': '#3D2C30',
+            'light-inverse-on-surface': '#FFECEF',
+            'light-inverse-primary': '#FFB1C4'
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '12px',
+            'md': '16px',
+            'lg': '24px',
+            'xl': '32px',
+            'full': '9999px'
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '56px',
+            'page-margin': '24px'
+          },
+          fontFamily: {
+            'display': ['"Englebert"', 'sans-serif'],
+            'headline': ['"Englebert"', 'sans-serif'],
+            'title': ['"Capriola"', 'sans-serif'],
+            'body': ['"Capriola"', 'sans-serif'],
+            'label': ['"Capriola"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace']
+          },
+          fontSize: {
+            'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '400' }],
+            'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+            'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Capriola&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container overflow-x-hidden">
+
+  <!-- Ambient Floating 3D Particles & Confetti Canvas -->
+  <canvas id="fx-canvas" class="fixed inset-0 pointer-events-none z-40" aria-hidden="true"></canvas>
+  <div id="floating-bg-elements" class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true"></div>
+
+  <!-- 3D Gift Box Surprise Intro Overlay -->
+  <div id="surprise-intro" class="fixed inset-0 z-50 flex flex-col items-center justify-center p-gutter-lg text-center">
+    <div class="intro-bg-glow" aria-hidden="true"></div>
+
+    <div class="relative z-10 max-w-sm w-full flex flex-col items-center gap-gutter-md">
+      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border-2 border-light-primary px-gutter-md py-gutter-xs shadow-md animate-bounce-slow">
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">redeem</span>
+        <span class="font-mono text-label-sm">SPECIAL DELIVERY // EARTH-FLORENTINA</span>
+      </span>
+
+      <h1 class="font-headline text-display-lg-mobile text-light-on-surface drop-shadow-sm">
+        Ada Kado 3D Buat Florentina!
+      </h1>
+      <p class="font-body text-body-md text-light-on-surface-variant">
+        Sentuh atau klik kotak kado ajaib di bawah untuk membuka kejutan ulang tahunmu ✨
+      </p>
+
+      <!-- 3D Interactive Gift Box -->
+      <button type="button" id="open-gift-btn" aria-label="Buka kado ulang tahun 3D" class="gift-stage my-gutter-sm focus:outline-none group cursor-pointer">
+        <div class="gift-box-3d" id="gift-box-3d">
+          <!-- Lid -->
+          <div class="gift-lid">
+            <div class="gift-lid-top">
+              <div class="gift-bow">
+                <span class="bow-loop bow-left"></span>
+                <span class="bow-loop bow-right"></span>
+                <span class="bow-knot"></span>
+              </div>
+            </div>
+            <div class="gift-lid-front"></div>
+            <div class="gift-lid-back"></div>
+            <div class="gift-lid-left"></div>
+            <div class="gift-lid-right"></div>
+          </div>
+          <!-- Base Cube -->
+          <div class="gift-base">
+            <div class="gift-face gift-front"><span class="gift-ribbon-v"></span></div>
+            <div class="gift-face gift-back"><span class="gift-ribbon-v"></span></div>
+            <div class="gift-face gift-left"><span class="gift-ribbon-v"></span></div>
+            <div class="gift-face gift-right"><span class="gift-ribbon-v"></span></div>
+            <div class="gift-face gift-bottom"></div>
+          </div>
+          <!-- Inner Glow -->
+          <div class="gift-inner-glow">💖</div>
+        </div>
+        <span class="gift-shadow"></span>
+      </button>
+
+      <div class="flex flex-col items-center gap-gutter-sm w-full">
+        <button type="button" id="open-gift-cta" class="btn-3d btn-3d-primary w-full inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">celebration</span>
+          <span>Buka Kejutan &amp; Putar Musik</span>
+        </button>
+        <button type="button" id="open-gift-mute-cta" class="text-label-sm font-mono text-light-primary underline underline-offset-4 opacity-80 hover:opacity-100">
+          Buka tanpa suara
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div class="relative z-10 min-h-screen flex flex-col max-w-2xl mx-auto shadow-2xl bg-light-background/95 border-x border-light-outline-variant/50">
+
+    <!-- Top Doomsday Incursion Alert Bar (Sticky) -->
+    <header id="doomsday-header" class="sticky top-0 z-30 bg-light-inverse-surface text-light-inverse-on-surface border-b-2 border-light-primary transition-colors duration-300">
+      <div class="px-gutter-md py-gutter-sm flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="doomsday-badge" role="status" class="shrink-0 inline-flex items-center gap-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-md py-gutter-xs transition-colors duration-300">
+            <span id="doomsday-badge-icon" class="material-symbols-outlined text-label-lg animate-pulse" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">warning</span>
+            <span id="doomsday-badge-text" class="font-mono text-label-sm">DOOMSDAY-2026</span>
+          </span>
+
+          <div class="flex items-center gap-gutter-xs">
+            <span id="love-meter-pill" class="hidden sm:inline-flex items-center gap-1 rounded-full bg-white/10 px-gutter-sm py-1 font-mono text-[11px] text-light-inverse-primary">
+              <span>❤️ 100%</span>
+            </span>
+            <button type="button" id="stabilize-universe-btn" class="btn-3d btn-3d-pink-sm inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">favorite</span>
+              <span id="stabilize-btn-label">Stabilkan</span>
+            </button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-md text-light-inverse-on-surface">
+            <span id="doomsday-banner-text">Semesta hampir runtuh, tapi cintaku ke Florentina tetap 100%!</span>
+          </p>
+        </div>
+        <!-- Mini Stability Progress Bar -->
+        <div class="w-full h-1.5 rounded-full bg-white/15 overflow-hidden">
+          <div id="stability-bar" class="h-full w-1/2 rounded-full bg-gradient-to-r from-light-secondary-container to-light-primary-container transition-all duration-500"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-light-surface-container-low border-b-2 border-light-outline-variant py-gutter-lg px-gutter-md overflow-hidden">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span role="status" class="pill-3d inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-md py-gutter-xs">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">cake</span>
+              <span class="font-mono text-label-sm">BIRTHDAY ARCHIVE</span>
+            </span>
+            <span role="status" class="pill-3d inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-high text-light-primary border border-light-outline-variant px-gutter-md py-gutter-xs">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+              <span class="font-mono text-label-sm">SPIDER-VERSE x DISNEY</span>
+            </span>
+          </div>
+
+          <h1 class="font-headline text-display-lg-mobile sm:text-headline-lg text-light-on-surface text-balance">
+            Happy Birthday, <span class="text-light-primary inline-block hover:scale-105 transition-transform">Florentina Natalia Anggraeni!</span>
+          </h1>
+          <p class="font-title text-title-md text-light-primary text-pretty">
+            Walaupun Doomsday datang, I love you in every universe. 🕸️👑💖
+          </p>
+
+          <!-- 3D Interactive Tilt Hero Visual Card -->
+          <div class="tilt-perspective">
+            <div id="hero-3d-card" class="tilt-card relative rounded-lg bg-light-surface-container-lowest border-2 border-light-primary p-gutter-sm shadow-xl">
+              <!-- Floating 3D Stickers -->
+              <span class="floating-sticker sticker-tl" aria-hidden="true">👑</span>
+              <span class="floating-sticker sticker-tr" aria-hidden="true">🕸️</span>
+              <span class="floating-sticker sticker-br" aria-hidden="true">🍓</span>
+
+              <div class="tilt-sheen" aria-hidden="true"></div>
+
+              <div class="rounded-md overflow-hidden bg-light-surface-container aspect-[4/3] relative">
+                <img src="images/hero_birthday.jpg" alt="Ilustrasi 3D lucu Spider-Hero dan Disney Princess merayakan ulang tahun dengan kue stroberi" class="w-full h-full object-cover">
+                <button type="button" id="hero-kiss-tap" class="absolute bottom-2 right-2 rounded-full bg-white/90 backdrop-blur-sm border border-light-primary px-3 py-1 font-mono text-label-sm text-light-primary shadow-md hover:scale-110 active:scale-95 transition-transform">
+                  Tap ❤️ <span id="hero-love-count">0</span>
+                </button>
+              </div>
+              <div class="pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Earth-Florentina</span>
+                  <span class="font-mono text-label-sm text-light-primary">STATUS: HAPPY BIRTHDAY!</span>
+                </div>
+                <button type="button" id="hero-party-btn" aria-label="Ledakkan confetti ulang tahun" class="btn-3d inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-primary border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">celebration</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Dari jaring laba-laba Spider-Man sampai istana Disney Princess, semua timeline sepakat hari ini spesial untukmu. (Geser atau miringkan kartu di atas buat lihat efek 3D-nya!)
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <button type="button" id="hero-open-letter-btn" class="btn-3d btn-3d-primary w-full inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">mail</span>
+              <span>Buka Surat Cinta</span>
+            </button>
+            <a href="#cake-section" class="btn-3d btn-3d-secondary w-full inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">cake</span>
+              <span>Tiup Lilin Kue 3D</span>
+            </a>
+          </div>
+
+          <!-- Mini Relationship Counter (Sejak 23 Mei 2024) -->
+          <div class="pill-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-lg" aria-hidden="true">📅</span>
+              <div class="flex flex-col">
+                <span class="font-mono text-[11px] text-light-primary uppercase">Earth-230524 // Sejak 23 Mei 2024</span>
+                <span class="font-body text-body-md text-light-on-surface">
+                  Sudah <strong id="love-days-count" class="text-light-primary">947</strong> hari bareng kamu 💖
+                </span>
+              </div>
+            </div>
+            <span id="love-clock-count" class="rounded-full bg-light-surface-container px-3 py-1 font-mono text-label-sm text-light-primary">
+              00j 00m 00d
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive 3D Birthday Cake Section -->
+      <section id="cake-section" class="py-gutter-lg px-gutter-md bg-gradient-to-b from-light-surface-container-low/50 to-light-background border-b-2 border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-md text-center items-center">
+          <span class="font-mono text-label-sm text-light-primary">INTERACTIVE 3D CAKE</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Tiup Lilinnya, Buat Permintaan!
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Tap setiap lilin yang menyala untuk meniupnya, atau tekan tombol tiup semua!
+          </p>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg shadow-md flex flex-col items-center gap-gutter-md">
+          <!-- 3D Layered CSS Cake -->
+          <div class="cake-3d-stage">
+            <div class="cake-3d" id="cake-3d">
+              <!-- Candles Row -->
+              <div class="candles-row" id="candles-row">
+                <button type="button" class="candle-3d lit" data-candle="1" aria-label="Tiup lilin 1">
+                  <span class="candle-flame"></span>
+                  <span class="candle-smoke"></span>
+                  <span class="candle-body"></span>
+                </button>
+                <button type="button" class="candle-3d lit" data-candle="2" aria-label="Tiup lilin 2">
+                  <span class="candle-flame"></span>
+                  <span class="candle-smoke"></span>
+                  <span class="candle-body"></span>
+                </button>
+                <button type="button" class="candle-3d lit" data-candle="3" aria-label="Tiup lilin 3">
+                  <span class="candle-flame"></span>
+                  <span class="candle-smoke"></span>
+                  <span class="candle-body"></span>
+                </button>
+                <button type="button" class="candle-3d lit" data-candle="4" aria-label="Tiup lilin 4">
+                  <span class="candle-flame"></span>
+                  <span class="candle-smoke"></span>
+                  <span class="candle-body"></span>
+                </button>
+                <button type="button" class="candle-3d lit" data-candle="5" aria-label="Tiup lilin 5">
+                  <span class="candle-flame"></span>
+                  <span class="candle-smoke"></span>
+                  <span class="candle-body"></span>
+                </button>
+              </div>
+              <!-- Top Layer -->
+              <div class="cake-tier cake-tier-top">
+                <div class="cake-icing"></div>
+                <div class="cake-strawberry s1">🍓</div>
+                <div class="cake-strawberry s2">🍓</div>
+              </div>
+              <!-- Bottom Layer -->
+              <div class="cake-tier cake-tier-bottom">
+                <div class="cake-icing-bottom"></div>
+                <div class="cake-web-badge">🕸️💖👑</div>
+              </div>
+              <!-- Plate -->
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+
+          <div id="cake-wish-banner" hidden class="w-full rounded-lg bg-light-surface-container border-2 border-light-primary p-gutter-md text-center animate-pop-in">
+            <p class="font-headline text-headline-md text-light-primary mb-1">Yeay! Semua lilin sudah ditiup! 🎉</p>
+            <p id="cake-wish-text" class="font-body text-body-md text-light-on-surface">
+              Semoga semua impian Florentina tahun ini terkabul satu per satu — terutama bahagia terus bareng aku!
+            </p>
+          </div>
+
+          <div id="mic-meter-wrap" hidden class="w-full max-w-xs flex flex-col items-center gap-1.5 animate-pop-in">
+            <p id="mic-status-text" class="font-mono text-label-sm text-light-primary">Tiup ke arah mic HP/laptop sekarang! 💨</p>
+            <div class="w-full h-3 rounded-full bg-light-surface-container border border-light-outline-variant overflow-hidden">
+              <div id="mic-level-bar" class="h-full w-0 rounded-full bg-gradient-to-r from-light-secondary-container to-light-primary transition-all duration-75"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm w-full">
+            <button type="button" id="blow-mic-btn" class="btn-3d btn-3d-secondary inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+              <span id="blow-mic-label">Tiup Pakai Mic</span>
+            </button>
+            <button type="button" id="blow-all-candles-btn" class="btn-3d btn-3d-primary inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">air</span>
+              <span>Tiup Semua Lilin!</span>
+            </button>
+            <button type="button" id="relight-candles-btn" hidden class="btn-3d btn-3d-secondary inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_fire_department</span>
+              <span>Nyalakan Lagi</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Universe Switcher Section -->
+      <section class="py-gutter-lg px-gutter-md">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-md">
+          <span class="font-mono text-label-sm text-light-primary">MULTIVERSE LOGS</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">
+            I Love You In Every Universe
+          </h2>
+        </div>
+
+        <div class="w-full">
+          <div role="tablist" aria-label="Multiverse timelines" class="flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container border border-light-outline-variant mb-gutter-md">
+            <button role="tab" id="tab-spiderverse" aria-selected="true" aria-controls="panel-spiderverse" tabindex="0" class="universe-tab flex-1 inline-flex items-center justify-center gap-gutter-xs rounded-md px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg transition-all">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">public</span>
+              <span>Spider</span>
+            </button>
+            <button role="tab" id="tab-princess" aria-selected="false" aria-controls="panel-princess" tabindex="-1" class="universe-tab flex-1 inline-flex items-center justify-center gap-gutter-xs rounded-md px-gutter-sm py-gutter-xs text-light-on-surface-variant font-label text-label-lg transition-all">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+              <span>Princess</span>
+            </button>
+            <button role="tab" id="tab-doomsday" aria-selected="false" aria-controls="panel-doomsday" tabindex="-1" class="universe-tab flex-1 inline-flex items-center justify-center gap-gutter-xs rounded-md px-gutter-sm py-gutter-xs text-light-on-surface-variant font-label text-label-lg transition-all">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">bolt</span>
+              <span>Doomsday</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Spider-Verse -->
+          <div role="tabpanel" id="panel-spiderverse" aria-labelledby="tab-spiderverse" tabindex="0" class="universe-panel card-3d-pop rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-primary">EARTH-199999 // SPIDER-SOCIETY</span>
+              <span class="text-xl" aria-hidden="true">🕷️</span>
+            </div>
+            <div class="rounded-md overflow-hidden aspect-[16/9] bg-light-surface-container border border-light-outline-variant">
+              <img src="images/memory_spider_date.jpg" alt="Ilustrasi 3D Spider-Hero dan Princess milkshake date" class="w-full h-full object-cover">
+            </div>
+            <h3 class="font-headline text-headline-md text-light-on-surface">
+              “With great birthday comes great strawberry cake!”
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Peter Parker dan Spider-Society sepakat: tidak ada canon event yang lebih penting dari bikin Florentina tersenyum hari ini.
+            </p>
+            <button type="button" id="shoot-web-btn" class="btn-3d btn-3d-secondary self-start inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs font-label text-label-lg mt-1">
+              <span>🕸️ Tembak Jaring Cinta!</span>
+            </button>
+          </div>
+
+          <!-- Panel 2: Princess Kingdom -->
+          <div role="tabpanel" id="panel-princess" aria-labelledby="tab-princess" tabindex="0" hidden class="universe-panel card-3d-pop rounded-lg bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-primary">DISNEY REALM // CASTLE</span>
+              <span class="text-xl" aria-hidden="true">👑</span>
+            </div>
+            <div class="rounded-md overflow-hidden aspect-[16/9] bg-light-surface-container border border-light-outline-variant">
+              <img src="images/memory_castle_picnic.jpg" alt="Ilustrasi 3D piknik istana pink Disney" class="w-full h-full object-cover">
+            </div>
+            <h3 class="font-headline text-headline-md text-light-on-surface">
+              “Mahkota Disney Princess resmi milik Florentina!”
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Semua lentera Rapunzel malam ini diterbangkan khusus buat ulang tahun Florentina Natalia Anggraeni.
+            </p>
+            <button type="button" id="launch-lantern-btn" class="btn-3d btn-3d-secondary self-start inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs font-label text-label-lg mt-1">
+              <span>🏮 Terbangkan Lentera!</span>
+            </button>
+          </div>
+
+          <!-- Panel 3: Doomsday Timeline -->
+          <div role="tabpanel" id="panel-doomsday" aria-labelledby="tab-doomsday" tabindex="0" hidden class="universe-panel card-3d-pop rounded-lg bg-light-inverse-surface text-light-inverse-on-surface border-2 border-light-primary p-gutter-md flex flex-col gap-gutter-sm shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-light-inverse-primary">EARTH-DOOM // INCURSION</span>
+              <span class="text-xl" aria-hidden="true">☄️</span>
+            </div>
+            <div class="rounded-md overflow-hidden aspect-[16/9] bg-light-surface-container border border-light-primary">
+              <img src="images/memory_doomsday_hug.jpg" alt="Ilustrasi 3D pelukan perisai hati saat Doomsday" class="w-full h-full object-cover">
+            </div>
+            <h3 class="font-headline text-headline-md text-light-inverse-on-surface">
+              “Even in Doomsday, I still choose you!”
+            </h3>
+            <p class="font-body text-body-md text-light-inverse-on-surface">
+              Biarpun meteor jatuh di mana-mana, misiku cuma satu: jagain senyum kamu di setiap semesta.
+            </p>
+            <button type="button" id="heart-shield-btn" class="btn-3d btn-3d-pink-sm self-start inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs font-label text-label-lg mt-1">
+              <span>🛡️ Aktifkan Perisai Hati!</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multiverse Character Greetings (3D Flip Cards!) -->
+      <section class="pb-gutter-lg px-gutter-md">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-md">
+          <span class="font-mono text-label-sm text-light-primary">MARVEL x DISNEY // TAP TO FLIP 3D</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface">
+            Ucapan Karakter Favorit
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Ketuk kartu untuk membaliknya dalam mode 3D dan lihat pesan rahasia mereka!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <!-- Flip Card 1 -->
+          <div class="flip-card" role="button" tabindex="0" aria-label="Balik kartu Spider-Man">
+            <div class="flip-card-inner">
+              <div class="flip-card-front rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-light-primary">SPIDER-MAN</span>
+                  <span class="text-lg">🕷️</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface">“Selamat ulang tahun, Florentina! Jaringku siap nangkap semua doa baik buatmu.”</p>
+                <span class="font-mono text-[11px] text-light-outline self-end">Tap untuk balik ↻</span>
+              </div>
+              <div class="flip-card-back rounded-md bg-light-primary text-light-on-primary border-2 border-light-primary p-gutter-md flex flex-col justify-center items-center text-center gap-gutter-xs">
+                <span class="text-2xl">🕸️🎂</span>
+                <p class="font-body text-body-md">“P.S. Jangan kasih tau Tony Stark, kue stroberinya udah kuamankan buat Florentina duluan!”</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 2 -->
+          <div class="flip-card" role="button" tabindex="0" aria-label="Balik kartu Doctor Strange">
+            <div class="flip-card-inner">
+              <div class="flip-card-front rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-light-primary">DOCTOR STRANGE</span>
+                  <span class="text-lg">🔮</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface">“Dari 14.000.605 masa depan, di semuanya dia tetap sayang kamu.”</p>
+                <span class="font-mono text-[11px] text-light-outline self-end">Tap untuk balik ↻</span>
+              </div>
+              <div class="flip-card-back rounded-md bg-light-inverse-surface text-light-inverse-on-surface border-2 border-light-primary p-gutter-md flex flex-col justify-center items-center text-center gap-gutter-xs">
+                <span class="text-2xl">✨🕰️</span>
+                <p class="font-body text-body-md">“Portal Time Stone dibuka khusus: hari ini Florentina bebas makan dessert sepuasnya tanpa kalori!”</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 3 -->
+          <div class="flip-card" role="button" tabindex="0" aria-label="Balik kartu Rapunzel & Cinderella">
+            <div class="flip-card-inner">
+              <div class="flip-card-front rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-light-primary">RAPUNZEL &amp; CINDERELLA</span>
+                  <span class="text-lg">👑</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface">“Semoga tahun barumu penuh cahaya lentera, warna pink, dan keajaiban!”</p>
+                <span class="font-mono text-[11px] text-light-outline self-end">Tap untuk balik ↻</span>
+              </div>
+              <div class="flip-card-back rounded-md bg-light-secondary-container text-light-on-secondary-container border-2 border-light-primary p-gutter-md flex flex-col justify-center items-center text-center gap-gutter-xs">
+                <span class="text-2xl">🏮👠</span>
+                <p class="font-body text-body-md">“Sepatu kacanya udah diganti jadi sneakers pink biar nyaman jalan-jalan bareng seharian!”</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 4 -->
+          <div class="flip-card" role="button" tabindex="0" aria-label="Balik kartu Spider-Gwen">
+            <div class="flip-card-inner">
+              <div class="flip-card-front rounded-md bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-light-primary">GHOST-SPIDER (GWEN)</span>
+                  <span class="text-lg">🩰</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface">“Happy Birthday Queen of Pink! Beat drum hari ini khusus buat ngerayain kamu.”</p>
+                <span class="font-mono text-[11px] text-light-outline self-end">Tap untuk balik ↻</span>
+              </div>
+              <div class="flip-card-back rounded-md bg-light-primary-container text-light-on-primary-container border-2 border-light-primary p-gutter-md flex flex-col justify-center items-center text-center gap-gutter-xs">
+                <span class="text-2xl">🥁🩷</span>
+                <p class="font-body text-body-md">“Tiket VIP keliling Earth-65 sudah siap. Jangan lupa bawa mood paling happy hari ini!”</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cute Interactive Mini-Game Section -->
+      <section class="pb-gutter-lg px-gutter-md">
+        <div class="rounded-xl bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md shadow-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-mono text-label-sm text-light-primary">ARCADE MINI-GAME</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Tangkap Kue &amp; Hati!</h2>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="rounded-full bg-light-surface-container px-3 py-1 font-mono text-label-sm text-light-primary">
+                Skor: <strong id="game-score">0</strong>/15
+              </span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Geser keranjang pink untuk menangkap 🍓 Kue (+2) &amp; 💖 Hati (+1), hindari ☄️ Meteor Doomsday! Raih 15 poin buat buka hadiah rahasia!
+          </p>
+
+          <div class="relative rounded-lg overflow-hidden border-2 border-light-outline-variant bg-gradient-to-b from-light-surface-container-low to-light-surface-container">
+            <canvas id="catch-game-canvas" width="480" height="280" class="w-full h-[240px] block touch-none"></canvas>
+            <div id="game-overlay" class="absolute inset-0 bg-light-inverse-surface/70 backdrop-blur-[2px] flex flex-col items-center justify-center p-gutter-md text-center gap-gutter-sm">
+              <span id="game-overlay-emoji" class="text-4xl">🍰💖</span>
+              <h3 id="game-overlay-title" class="font-headline text-headline-md text-white">Siap Main, Florentina?</h3>
+              <p id="game-overlay-desc" class="font-body text-body-md text-light-inverse-on-surface">Kumpulkan 15 poin untuk klaim Voucher Spesial!</p>
+              <button type="button" id="start-game-btn" class="btn-3d btn-3d-primary rounded-full px-gutter-lg py-gutter-xs font-label text-label-lg">
+                Mulai Main!
+              </button>
+            </div>
+          </div>
+
+          <!-- Unlocked Secret Reward -->
+          <div id="game-reward-card" hidden class="rounded-lg bg-light-tertiary-container text-light-on-tertiary-container p-gutter-md border-2 border-light-tertiary flex items-center gap-gutter-sm animate-pop-in">
+            <span class="text-3xl shrink-0">🎟️</span>
+            <div class="flex flex-col">
+              <span class="font-mono text-label-sm uppercase">Hadiah Terbuka!</span>
+              <p class="font-body text-body-md font-semibold">Voucher Pelukan Anti-Doomsday + Es Krim &amp; Nonton Bareng Unlimited (Berlaku Seumur Hidup!)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rekapan Memories So Cuty Section (23 Real Photos + 3D Deck) -->
+      <section id="memories-section" class="bg-light-surface-container-low border-y-2 border-light-outline-variant py-gutter-lg px-gutter-md">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-md">
+          <span class="font-mono text-label-sm text-light-primary">SCRAPBOOK ARCHIVE // 23 MOMEN ASLI</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Rekapan Memories So Cuty
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Geser tumpukan Polaroid 3D di bawah atau jelajahi semua 23 foto kenangan kita! Tap foto mana saja untuk lihat lebih besar.
+          </p>
+        </div>
+
+        <!-- 3D Interactive Photo Deck -->
+        <div class="mb-gutter-lg rounded-xl bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md shadow-lg">
+          <div class="flex items-center justify-between mb-gutter-sm">
+            <span class="font-mono text-label-sm text-light-primary">3D MEMORY DECK</span>
+            <span id="deck-counter" class="rounded-full bg-light-surface-container px-3 py-0.5 font-mono text-label-sm text-light-primary">1 / 23</span>
+          </div>
+
+          <div class="deck-3d-stage" id="deck-3d-stage">
+            <div class="deck-card-back deck-back-2" aria-hidden="true"></div>
+            <div class="deck-card-back deck-back-1" aria-hidden="true"></div>
+            <article id="deck-active-card" class="deck-card-front rounded-lg bg-white border-2 border-light-outline-variant p-2.5 shadow-xl cursor-pointer">
+              <div class="w-full aspect-[4/3] rounded-md overflow-hidden bg-light-surface-container relative">
+                <img id="deck-img" src="images/cosplay_spiderman.jpg" alt="Kenangan Florentina" class="w-full h-full object-cover object-top transition-transform duration-300">
+                <span id="deck-tag" class="absolute top-2 left-2 rounded-full bg-light-inverse-surface/85 text-white px-2.5 py-0.5 font-mono text-[11px]">SPIDER-VERSE</span>
+              </div>
+              <div class="pt-2.5 px-1 flex flex-col gap-1">
+                <h3 id="deck-title" class="font-title text-title-md text-light-on-surface">Cosplay Spider-Man &amp; Gwen!</h3>
+                <p id="deck-story" class="font-body text-body-md text-light-on-surface-variant line-clamp-2">Duo Spider-Verse paling gemes di depan poster Across the Spider-Verse.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="mt-gutter-md flex items-center justify-between gap-2">
+            <button type="button" id="deck-prev-btn" class="btn-3d btn-3d-secondary flex-1 inline-flex items-center justify-center gap-1 rounded-full py-2 font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              <span>Prev</span>
+            </button>
+            <button type="button" id="deck-shuffle-btn" aria-label="Acak foto kenangan" title="Acak Foto" class="btn-3d btn-3d-pink-sm px-4 py-2 rounded-full inline-flex items-center justify-center gap-1 font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shuffle</span>
+            </button>
+            <button type="button" id="deck-next-btn" class="btn-3d btn-3d-primary flex-1 inline-flex items-center justify-center gap-1 rounded-full py-2 font-label text-label-lg">
+              <span>Next</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap items-center gap-1.5 mb-gutter-md" role="group" aria-label="Filter kategori kenangan">
+          <button type="button" data-filter="all" class="gallery-filter-btn active rounded-full px-3 py-1.5 font-mono text-label-sm border border-light-primary bg-light-primary text-white">Semua (23)</button>
+          <button type="button" data-filter="marvel" class="gallery-filter-btn rounded-full px-3 py-1.5 font-mono text-label-sm border border-light-outline-variant bg-white text-light-on-surface">Spider &amp; Marvel (5)</button>
+          <button type="button" data-filter="beach" class="gallery-filter-btn rounded-full px-3 py-1.5 font-mono text-label-sm border border-light-outline-variant bg-white text-light-on-surface">Pantai &amp; Piknik (7)</button>
+          <button type="button" data-filter="sweet" class="gallery-filter-btn rounded-full px-3 py-1.5 font-mono text-label-sm border border-light-outline-variant bg-white text-light-on-surface">Gemes &amp; Spesial (11)</button>
+        </div>
+
+        <!-- Dynamic 23-Photo Polaroid Grid -->
+        <div id="memories-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm"></div>
+      </section>
+
+      <!-- Love Jar 3D: Toples Sticky Notes Alasan Sayang Florentina -->
+      <section id="love-jar-section" class="py-gutter-lg px-gutter-md bg-light-background border-b-2 border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-md text-center items-center">
+          <span class="font-mono text-label-sm text-light-primary">LOVE JAR 3D // STICKY NOTES</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Toples Sticky Notes Untuk Florentina
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Terinspirasi dari sticky notes penuh semangatmu! Ketuk toples kaca 3D ini untuk mengambil 1 alasan kenapa aku sayang kamu 📝💛
+          </p>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-lowest border-2 border-light-outline-variant p-gutter-lg shadow-md flex flex-col items-center gap-gutter-md">
+          <button type="button" id="love-jar-btn" aria-label="Ambil satu sticky note dari toples cinta" class="love-jar-stage focus:outline-none cursor-pointer group">
+            <div class="love-jar-3d" id="love-jar-3d">
+              <div class="jar-lid">
+                <span class="jar-ribbon">🎀</span>
+              </div>
+              <div class="jar-neck"></div>
+              <div class="jar-glass">
+                <div class="jar-shine"></div>
+                <span class="mini-note n1">💛</span>
+                <span class="mini-note n2">🩷</span>
+                <span class="mini-note n3">📝</span>
+                <span class="mini-note n4">💖</span>
+                <span class="mini-note n5">✨</span>
+                <span class="mini-note n6">🌸</span>
+              </div>
+            </div>
+          </button>
+
+          <div id="love-jar-note-card" class="sticky-note-pop w-full max-w-sm rounded-md p-gutter-md text-center relative">
+            <span class="sticky-tape" aria-hidden="true"></span>
+            <span id="love-jar-counter" class="font-mono text-[11px] text-light-primary uppercase block mb-1">Catatan #1 / 16</span>
+            <p id="love-jar-text" class="font-headline text-headline-md text-light-on-surface leading-snug">
+              “Senyum kamu waktu lagi excited (apalagi di depan poster Marvel!) selalu jadi moodbooster nomor satu buat aku.”
+            </p>
+          </div>
+
+          <button type="button" id="draw-note-btn" class="btn-3d btn-3d-primary inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sticky_note_2</span>
+            <span>Ambil Sticky Note Lain!</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Birthday Vault -->
+      <section class="py-gutter-lg px-gutter-md">
+        <article class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border-2 border-light-primary p-gutter-lg shadow-lg flex flex-col gap-gutter-md text-center items-center">
+          <span class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-light-surface-container text-light-primary shadow-inner animate-bounce-slow">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+          </span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Pesan Rahasia Untuk Florentina
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Semua doa paling tulus dan alasan kenapa kamu jadi pusat semestaku tersimpan di dalam amplop 3D ini.
+          </p>
+          <button type="button" id="vault-open-letter-btn" class="btn-3d btn-3d-primary w-full inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">mark_email_read</span>
+            <span>Buka Surat Ulang Tahun</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container border-t-2 border-light-outline-variant py-gutter-md px-gutter-md text-center flex flex-col gap-gutter-xs pb-20 sm:pb-gutter-md">
+      <p class="font-body text-body-md text-light-on-surface-variant">
+        Dibuat penuh cinta khusus untuk Florentina Natalia Anggraeni.
+      </p>
+      <span class="font-mono text-label-sm text-light-primary">
+        I LOVE YOU IN EVERY UNIVERSE 💖
+      </span>
+    </footer>
+
+  </div>
+
+  <!-- Floating Party Controls (Music + Confetti) -->
+  <div class="fixed bottom-4 right-4 z-40 flex items-center gap-2">
+    <button type="button" id="floating-confetti-btn" aria-label="Ledakkan confetti" title="Confetti!" class="btn-3d w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-primary border-2 border-light-primary shadow-lg inline-flex items-center justify-center">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">celebration</span>
+    </button>
+    <button type="button" id="floating-music-btn" aria-label="Putar atau jeda lagu I See the Light" title="I See the Light - Tangled" class="btn-3d btn-3d-primary rounded-full px-4 h-11 shadow-lg inline-flex items-center gap-1.5 font-label text-label-lg">
+      <span id="music-icon" class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">music_note</span>
+      <span id="music-label" class="text-label-sm font-mono">I See the Light</span>
+    </button>
+  </div>
+
+  <!-- Memory Detail Lightbox Modal (with Prev / Next Navigation) -->
+  <div id="memory-modal" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/80 backdrop-blur-xs flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-memory-title">
+    <div class="modal-pop-card w-full max-w-md rounded-xl bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md shadow-2xl flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span id="modal-memory-code" class="font-mono text-label-sm text-light-primary">EARTH-616</span>
+        <button type="button" id="close-memory-modal" aria-label="Tutup detail kenangan" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="w-full max-h-[52vh] rounded-md overflow-hidden bg-light-surface-container border border-light-outline-variant flex items-center justify-center">
+        <img id="modal-memory-img" src="images/cosplay_spiderman.jpg" alt="Detail kenangan" class="w-full h-full max-h-[52vh] object-contain">
+      </div>
+      <h3 id="modal-memory-title" class="font-headline text-headline-md text-light-on-surface">Judul Kenangan</h3>
+      <p id="modal-memory-story" class="font-body text-body-md text-light-on-surface-variant">Cerita kenangan.</p>
+      <div class="pt-gutter-xs flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+        <button type="button" id="modal-prev-btn" class="btn-3d btn-3d-secondary inline-flex items-center gap-1 rounded-full px-3 py-1.5 font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          <span>Prev</span>
+        </button>
+        <button type="button" id="modal-like-btn" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container px-3.5 py-1.5 font-mono text-label-sm text-light-primary border border-light-outline-variant hover:scale-105 transition-transform">
+          <span>💖</span><span id="modal-like-count">0</span>
+        </button>
+        <button type="button" id="modal-next-btn" class="btn-3d btn-3d-primary inline-flex items-center gap-1 rounded-full px-3 py-1.5 font-label text-label-lg">
+          <span>Next</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3D Wax-Sealed Love Letter Modal -->
+  <div id="letter-modal" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/75 backdrop-blur-xs flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="letter-modal-title">
+    <div class="modal-pop-card w-full max-w-sm rounded-xl bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md shadow-2xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span class="font-mono text-label-sm text-light-primary">SURAT CINTA 3D</span>
+        <button type="button" id="close-letter-modal" aria-label="Tutup surat cinta" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- 3D Envelope Visual -->
+      <div id="envelope-container" class="envelope-stage">
+        <div id="envelope-3d" class="envelope-3d">
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <button type="button" id="wax-seal-btn" class="wax-seal" aria-label="Buka segel surat">
+            <span>💖</span>
+          </button>
+        </div>
+        <p id="envelope-hint" class="font-mono text-label-sm text-light-primary text-center mt-2">Tap segel hati untuk membuka surat ✨</p>
+      </div>
+
+      <!-- Letter Content (Reveals after seal tap) -->
+      <div id="letter-content-body" hidden class="flex flex-col gap-gutter-md animate-pop-in">
+        <h3 id="letter-modal-title" class="font-headline text-headline-lg-mobile text-light-on-surface text-center">
+          Selamat Ulang Tahun, Florentina! 🎂
+        </h3>
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm max-h-60 overflow-y-auto">
+          <p class="font-body text-body-md text-light-on-surface">
+            Semoga di umur yang baru ini kamu selalu dikelilingi hal-hal manis, tawa tanpa batas, dan keajaiban kecil setiap hari—persis seperti cerita Disney Princess favoritmu.
+          </p>
+          <p class="font-body text-body-md text-light-on-surface">
+            Dan kalau Doomsday beneran datang, seperti Spider-Man yang selalu balik ke rumahnya, aku juga akan selalu pulang ke kamu. <strong>I love you in every universe!</strong>
+          </p>
+          <p class="font-mono text-label-sm text-light-primary text-right pt-1">
+            — Dari orang yang paling sayang kamu 💖
+          </p>
+        </div>
+        <button type="button" id="letter-hug-btn" class="btn-3d btn-3d-primary w-full inline-flex items-center justify-center gap-gutter-sm rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">favorite</span>
+          <span>Simpan di Hati (<span id="hug-counter">0</span>x Pelukan)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" hidden class="fixed top-24 left-1/2 -translate-x-1/2 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface border-2 border-light-primary px-gutter-md py-gutter-xs shadow-xl font-body text-body-md whitespace-nowrap">
+  </div>
+
+  <audio id="bg-music" src="audio/i_see_the_light.mp3" loop preload="auto"></audio>
+  <script src="js/app.js"></script>
+</body>
+</html>
